@@ -1,0 +1,77 @@
+\documentclass[12pt, a4paper]{ctexart}
+
+% 页面设置
+\usepackage{geometry}
+\geometry{top=2.54cm, bottom=2.54cm, left=3.17cm, right=3.17cm}
+
+% 行间距设置
+\usepackage{setspace}
+\onehalfspacing
+
+% 数学公式
+\usepackage{amsmath}
+\usepackage{amssymb}
+
+% 图表设置
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{float}
+
+% 参考文献
+\usepackage[super,square,numbers,sort&compress]{natbib}
+\bibliographystyle{gbt7714-numerical}
+
+% 超链接
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=black, citecolor=black, urlcolor=black}
+
+% 标题格式设置
+\ctexset{
+    section = {
+        format = \zihao{xiaosi}\heiti\bfseries,
+        beforeskip = 0.5\baselineskip,
+        afterskip = 0.5\baselineskip,
+    },
+    subsection = {
+        format = \zihao{wuhao}\heiti\bfseries,
+    },
+    subsubsection = {
+        format = \zihao{xiaowu}\heiti\bfseries,
+    },
+}
+
+% 段落设置
+\setlength{\parindent}{2em}
+
+\begin{document}
+
+% 作者信息
+\begin{center}
+    \zihao{5}赵六
+    \\
+    \zihao{5}某某研究院
+\end{center}
+
+% 摘要
+\begin{center}
+    \zihao{4}\heiti\bfseries 摘要
+\end{center}
+
+\vspace{-0.5\baselineskip}
+\zihao{xiaowu}本文综述了机器学习在自然语言处理领域的应用。
+
+% 关键词
+\noindent\zihao{xiaowu}\heiti\bfseries 关键词：\zihao{xiaowu}自然语言处理；机器学习；深度学习
+
+% 正文内容
+
+\section{引言}
+
+自然语言处理是人工智能的重要分支。
+
+\section{方法}
+
+我们使用了多种机器学习方法。
+
+\end{document}
