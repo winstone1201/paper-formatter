@@ -27,3 +27,6 @@ Thumbs.db
 # ngrok
 ngrok.exe
 ngrok.zip
+
+# Logs
+debug.log
